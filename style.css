@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    width: 1200px;
+    margin: 0 auto;
+}
+header{
+    background-image: linear-gradient(to button),rgba(226,246,252,100%) rgba(255,255,255,0);
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 0px;
+}
+nav h2{
+    color: #42A7C3;
+    font-size: 36px;
+}
+nav a{
+    color: #333333;
+    font-size: 18px;
+    margin: 0px 20px;
+}
+nav ul li{
+    display: inline-block;
+}
+nav button{
+    background-color: #FA8443;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.text h1{
+    font-size: 56px;
+    gap: 25px;
+}
+.text p{
+    margin: 20px 0px;
+    color: #333333;
+    font-size: 18px;
+    line-height: 30px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: auto auto auto auto;  
+    gap: 35px; 
+
+}
+.card{
+    background-color: rgba(240, 240, 240, 45% );
+    border-radius: 8px;
+}
+.list{
+    margin-left: 20px ;   
+}
+.list h5{
+    color: #333333;
+}
+.list p{
+    margin: 8px 0px;
+    color: #8F8F8F;
+    font-size: 10px;
+}
+.list h6{
+    margin: 10px 0px;
+}
+.list a{
+    color: #347F90;
+}
+
+.for{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 175px;
+       gap: 90px;
+}
+.ill{
+    margin-top: 50px;
+}
+.as{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 17px 0px;
+    transition: 1s;
+    margin-bottom: 30px;
+    padding: 30px;
+    border-radius: 9px;
+}
+.fly{
+    margin-top:30px ;
+}
+.as:hover{
+    border: none;
+    box-shadow: 0px 16px 24px 0px;
+
+}
